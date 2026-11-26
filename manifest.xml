@@ -1,2 +1,10 @@
 remote edit,splash screen
+<<<<<<< HEAD
 local edit,login activity
+<<<<<<< HEAD
+remote edit,dark theme
+
+local edit,login activity
+>>>>>>> 9397b7a (local submission login activity)
+local edit,feature branch,navigation
+>>>>>>> feature-branch
