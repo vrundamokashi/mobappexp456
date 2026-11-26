@@ -1,2 +1,6 @@
 remote edit,splash screen
+<<<<<<< HEAD
 remote edit,dark theme
+=======
+local edit,login activity
+>>>>>>> 9397b7a (local submission login activity)
